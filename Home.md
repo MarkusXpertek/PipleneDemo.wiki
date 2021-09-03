@@ -4,5 +4,8 @@ A CI/CD pipeline introduces monitoring and automation to improve the process of 
 
 ## git flow
 ## semantic versioning
-
 ## Our Pipeline
+
+### Github Actions
+### Github Packages
+### SonarQube
