@@ -18,16 +18,27 @@ So, SemVer is of the form Major.Minor.Patch.
 
 [Semantic Versioning](https://www.geeksforgeeks.org/introduction-semantic-versioning/)
 ## Our Pipeline
->- Plan
-> > Trello, Agile methodology, Sprint master Denny
+> # Plan
+> > - Trello
+> > - Agile methodology
+> > - Sprint master Denny
 >- Build
-> 
->- Test
->- Code Analysis
->- Release
->- Deploy
->- Integration Test
->- Monitoring And Logging
+> > - Visual Studio, Visual Studio Code, sonarlint
+> > -  
+> - Unit Testing
+> > - X-Unit
+> > - 
+> - Code Analysis
+> > - sonatqube
+> > - 
+> - Release
+> > - Docker, Github Actions, Github Packages
+> - Deploy
+> > - Docker, Docker-compose, nginx
+> - Integration Test
+> > - Postman
+> - Monitoring And Logging 
+> > - Grafana
 ### Github Actions
 ### Github Packages
 ### SonarQube
